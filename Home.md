@@ -2,6 +2,7 @@ info
 - - -
 1. [라즈베리파이와자바스크립트로만드는 IoT](https://www.slideshare.net/circulus_official/iot-78841473)  
 2. [AWS제공 잡지식](https://aws.amazon.com/ko/blogs/korea/running-express-applications-on-aws-lambda-and-amazon-api-gateway/?adbsc=social_20161006_66597796&adbid=1772537373002956&adbpl=fb&adbpr=1563378127252216)  
+3. [4차 산업혁명 대응계획(ko).pdf](http://bcho.tistory.com/tag/node.js)
 
 News
 - - -
