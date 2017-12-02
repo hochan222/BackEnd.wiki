@@ -1,3 +1,7 @@
+info
+- - -
+1. [라즈베리파이와자바스크립트로만드는 IoT](https://www.slideshare.net/circulus_official/iot-78841473)
+
 News
 - - -
 1. [Node.js vs Ayo.js분기](http://www.ciokorea.com/news/35340)  
