@@ -18,7 +18,8 @@ News
 >[PHP가 싫은 12가지 이유](http://www.itworld.co.kr/slideshow/87562)  
 8. 웹언어 비교
 >[asp, jsp, php](https://m.blog.naver.com/PostView.nhn?blogId=dhc97&logNo=220323317726&proxyReferer=https%3A%2F%2Fwww.google.co.jp%2F)  
-9. [당신이 2017년에 배워야 하는 언어, 프레임워크, 도구 (2017년 웹 ...](http://web-front-end.tistory.com/39)
+9. [당신이 2017년에 배워야 하는 언어, 프레임워크, 도구 (2017년 웹 ...](http://web-front-end.tistory.com/39)  
+10. [인프라 엔지니어링 첫걸음: 클라우드 시대에 맞는 인프라 엔지니어링 기초](https://books.google.co.jp/books?id=IGYyDwAAQBAJ&pg=PA59&lpg=PA59&dq=%EC%84%9C%EB%B2%84+%EC%96%B8%EC%96%B4+%EB%B9%84%EA%B5%90&source=bl&ots=e9mZXD8XLr&sig=F0CqQPetID4k-TRBzFvjE0y1smI&hl=ko&sa=X&ved=0ahUKEwjGuPyUr-3XAhVBHJQKHUPPA8I4FBDoAQhOMAk#v=onepage&q=%EC%84%9C%EB%B2%84%20%EC%96%B8%EC%96%B4%20%EB%B9%84%EA%B5%90&f=false)
 
 
 
