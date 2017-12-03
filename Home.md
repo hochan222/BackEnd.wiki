@@ -14,7 +14,7 @@ News
 6. [월마트, 리액트·노드JS 플랫폼 오픈소스로 공개_2016.10.04](http://www.bloter.net/archives/264732)  
 > http://www.electrode.io/  
 
-> * 웹언어 비교
->>[asp, jsp, php](https://m.blog.naver.com/PostView.nhn?blogId=dhc97&logNo=220323317726&proxyReferer=https%3A%2F%2Fwww.google.co.jp%2F)  
+7. 웹언어 비교
+>[asp, jsp, php](https://m.blog.naver.com/PostView.nhn?blogId=dhc97&logNo=220323317726&proxyReferer=https%3A%2F%2Fwww.google.co.jp%2F)  
 
 
