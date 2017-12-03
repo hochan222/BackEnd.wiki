@@ -18,6 +18,7 @@ News
 >[PHP가 싫은 12가지 이유](http://www.itworld.co.kr/slideshow/87562)  
 8. 웹언어 비교
 >[asp, jsp, php](https://m.blog.naver.com/PostView.nhn?blogId=dhc97&logNo=220323317726&proxyReferer=https%3A%2F%2Fwww.google.co.jp%2F)  
+9. [당신이 2017년에 배워야 하는 언어, 프레임워크, 도구 (2017년 웹 ...](http://web-front-end.tistory.com/39)
 
 
 
