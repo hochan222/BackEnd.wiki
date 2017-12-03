@@ -13,8 +13,11 @@ News
 5. [Node.js 사용이유](http://www.evontech.com/what-we-are-saying/entry/10-reasons-why-nodejs-has-become-a-top-choice-for-web-application-development.html)  
 6. [월마트, 리액트·노드JS 플랫폼 오픈소스로 공개_2016.10.04](http://www.bloter.net/archives/264732)  
 > http://www.electrode.io/  
-7. [이제와서 PHP로 개발해야 하는 이유_2016-02-01](https://www.tokyobranch.net/archives/6693)
+7. PHP
+>[이제와서 PHP로 개발해야 하는 이유_2016-02-01](https://www.tokyobranch.net/archives/6693)
+>[PHP가 싫은 12가지 이유](http://www.itworld.co.kr/slideshow/87562)  
 8. 웹언어 비교
 >[asp, jsp, php](https://m.blog.naver.com/PostView.nhn?blogId=dhc97&logNo=220323317726&proxyReferer=https%3A%2F%2Fwww.google.co.jp%2F)  
+
 
 
