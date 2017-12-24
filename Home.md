@@ -24,5 +24,6 @@ News
 11. [게임부터 화상연결까지…뜨는 웹 표준 기술 8가지_2017.12.06](http://m.zdnet.co.kr/news_view.asp?article_id=20171206145233)  
 12. [Top 15 Effective Node.Js Tools Web Developers Shouldn't Miss_2017_6_7](http://findnerd.com/list/view/Top-15-Effective-Node-Js-Tools-Web-Developers-Shouldn-t-Miss/33795/)  
 13. [개알못인 당신이 웹개발을 시작한다면 (1)](https://medium.com/happyprogrammer-in-jeju/%EA%B0%9C%EC%95%8C%EB%AA%BB%EC%9D%B8-%EB%8B%B9%EC%8B%A0%EC%9D%B4-%EC%9B%B9%EA%B0%9C%EB%B0%9C%EC%9D%84-%EC%8B%9C%EC%9E%91%ED%95%9C%EB%8B%A4%EB%A9%B4-1-9415c014a1300)  
+14. [nginx..?](https://m.blog.naver.com/PostView.nhn?blogId=jhc9639&logNo=220967352282&proxyReferer=https%3A%2F%2Fwww.google.co.jp%2F)  
 
 
