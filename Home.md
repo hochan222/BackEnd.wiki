@@ -4,6 +4,7 @@ info
 2. [AWS제공 잡지식](https://aws.amazon.com/ko/blogs/korea/running-express-applications-on-aws-lambda-and-amazon-api-gateway/?adbsc=social_20161006_66597796&adbid=1772537373002956&adbpl=fb&adbpr=1563378127252216)  
 3. [4차 산업혁명 대응계획(ko).pdf](http://bcho.tistory.com/tag/node.js)
 4. [Django_배우기_한글화](https://docs.djangoproject.com/ko/1.11/) - https://docs.djangoproject.com/ko/1.11/  
+5. [html_game](http://developer-world.tistory.com/3?category=746328)  
 
 News
 - - -
